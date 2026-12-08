@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Tro ly Van hanh LogiX-VN can goi tool va tra loi tieng Viet chinh xac, nen gioi han KLD <= 0.05, top-1 >= 90% va khong tut qua 5 diem % tren tap tieng Viet."
 }
